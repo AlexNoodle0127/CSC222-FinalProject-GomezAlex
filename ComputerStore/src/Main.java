@@ -48,6 +48,7 @@ public class Main {
                 case 5 -> exportTopN(components, sc);
                 case 6 -> saveAllComponents(components);
                 case 7 -> exportPriceStats(components);
+                case 8 -> AddComponent(components);
                 case 0 -> System.out.println("Exiting program...");
                 default -> System.out.println("Please choose an option between 0 and 7");
             }
@@ -66,6 +67,7 @@ public class Main {
         return input.isEmpty() ? DEFAULT_PATH : input;
     }
 
+    // The banner that is used whenever the data is outputted
     private static void printBanner(String Path, int count) {
         String ts = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm"));
         String line = "=".repeat(64);
@@ -77,6 +79,7 @@ public class Main {
         System.out.println();
     }
 
+    // This is the main menuloop that is printed, shows all the options to the user
     private static void printMenu() {
         System.out.println("=============================================");
         System.out.println("Computer Hardware Store");
@@ -88,10 +91,12 @@ public class Main {
         System.out.println("(5) Export Most Expensive");
         System.out.println("(6) Export All Components");
         System.out.println("(7) Export Price Stats");
+        System.out.println("(8) Add Component");
         System.out.println("(0) Exit");
         System.out.println("=============================================");
     }
 
+    // This reads the uder's input for the menu option they want
     private static int readInt(Scanner sc, String prompt) {
         while (true) {
             System.out.print(prompt);
@@ -99,12 +104,13 @@ public class Main {
             try {
                 return Integer.parseInt(line);
             } catch (NumberFormatException e) {
-                System.out.println("Please enter a valid number")
+                System.out.println("Please enter a valid number");
 
             }
         }
     }
 
+    // This is the module that loads the components from a file
     private static ArrayList<Components> loadComponents(String path) {
         ArrayList<Components> list = new ArrayList<>();
         File f = new File(path);
@@ -129,9 +135,51 @@ public class Main {
 
 
             String[] p = line.split(",", -1);
-            if (p/)
+            if (p.length != 7) continue;
+
+            String id = p[0].trim();
+            String name = p[1].trim();
+            String type = p[2].trim();
+            String priceStr = p[3].trim();
+            String brand = p[4].trim();
+            String release = p[5].trim();
+            String stock = p[6].trim();
+
+            if (name.isEmpty() || type.isEmpty()) continue;
+
+            double price;
+            try {
+                price = Double.parseDouble(priceStr);
+                if (price < 0) continue;
+            } catch (NumberFormatException e) {
+                continue;
+            }
         }
+        return list;
     }
+
+    // Lists all components
+
+    private static void listAllComponents(ArrayList<Components> components) {
+        if (Components.isEmpty()) {
+            System.out.println("No data has been loaded");
+            return;
+        }
+        System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
+                "id", "name", "type", "priceStr", "brand", "release", "stock");
+        System.out.println("-".repeat(90));
+        for (Components c : components) {
+            String id = c.isRequired() ? "[Required]" : (c.getcomponentType().isBlank() ? "-" : "[Optional]");
+            String type = b.getcomponentType().isBlank() ? "-" : b.getcomponentType();
+            System.out.printf("%-30.30s %-22.22s $%9.2f %-10.10s %-10.10s%n",
+                    c.getName(), c.getPrice(), c.getBrand, c.getRelease, c.getStock, id, type);
+        }
+        System.out.println("\n==============================\nTotal: " + components.size() + " Components" + "\n=================================");
+
+    }
+
+    // Searches by Component Type
+
 
 
 
