@@ -16,7 +16,7 @@ public class Components {
         this.brand = brand;
         this.release = release;
         this.stock = stock;
-        this.required = required;
+        this.componentType = componentType;
     }
 
     public String getID() { return id; }
