@@ -6,6 +6,11 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
+import java.util.Locale;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.io.FileNotFoundException;
+
 
 
 public class Main {
@@ -28,10 +33,10 @@ public class Main {
         String CSVPath = promptforCSVPath(sc);
 
         // This loads data from the CSV into the ArrayList used for Components
-        ArrayList<Components> components = loadComponents(dataPath);
+        ArrayList<Components> components = loadComponents(CSVPath);
 
         // This prints the header, essentially the main thing you see before the data
-        printBanner(dataPath, components.size());
+        printBanner(CSVPath, components.size());
 
 
         // The Main Menu loop
@@ -48,7 +53,7 @@ public class Main {
                 case 5 -> exportTopN(components, sc);
                 case 6 -> saveAllComponents(components);
                 case 7 -> exportPriceStats(components);
-                case 8 -> AddComponent(components);
+                case 8 -> AddComponent(components, sc);
                 case 0 -> System.out.println("Exiting program...");
                 default -> System.out.println("Please choose an option between 0 and 7");
             }
@@ -110,6 +115,11 @@ public class Main {
         }
     }
 
+    private static boolean looksLikeHeader(String line) {
+        String lower = line.toLowerCase(Locale.ROOT);
+        return lower.startsWith("id,") || lower.contains("price");
+    }
+
     // This is the module that loads the components from a file
     private static ArrayList<Components> loadComponents(String path) {
         ArrayList<Components> list = new ArrayList<>();
@@ -129,56 +139,131 @@ public class Main {
                     continue;
                 }
                 firstLine = false;
-                continue;
+
+                String[] p = line.split(",", -1);
+                if (p.length != 7) continue;
+
+                String id = p[0].trim();
+                String name = p[1].trim();
+                String type = p[2].trim();
+                String priceStr = p[3].trim();
+                String brand = p[4].trim();
+                String release = p[5].trim();
+                String stock = p[6].trim();
+                if (name.isEmpty() || type.isEmpty()) continue;
+
+                double price;
+                try {
+                    price = Double.parseDouble(priceStr);
+                    if (price < 0) continue;
+                } catch (NumberFormatException e) {
+                    continue;
+                }
             }
-            firstLine = false;
 
-
-            String[] p = line.split(",", -1);
-            if (p.length != 7) continue;
-
-            String id = p[0].trim();
-            String name = p[1].trim();
-            String type = p[2].trim();
-            String priceStr = p[3].trim();
-            String brand = p[4].trim();
-            String release = p[5].trim();
-            String stock = p[6].trim();
-
-            if (name.isEmpty() || type.isEmpty()) continue;
-
-            double price;
-            try {
-                price = Double.parseDouble(priceStr);
-                if (price < 0) continue;
-            } catch (NumberFormatException e) {
-                continue;
-            }
+        } catch (FileNotFoundException e) {
+            System.out.println("Error when reading file: " + e.getMessage());
         }
         return list;
     }
 
+
+
     // Lists all components
 
     private static void listAllComponents(ArrayList<Components> components) {
-        if (Components.isEmpty()) {
+        if (components.isEmpty()) {
             System.out.println("No data has been loaded");
             return;
         }
         System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
-                "id", "name", "type", "priceStr", "brand", "release", "stock");
+                "id", "name", "type", "price", "brand", "release", "stock");
         System.out.println("-".repeat(90));
         for (Components c : components) {
-            String id = c.isRequired() ? "[Required]" : (c.getcomponentType().isBlank() ? "-" : "[Optional]");
-            String type = b.getcomponentType().isBlank() ? "-" : b.getcomponentType();
+            String id = c.isRequired() ? "[Required]" : (c.getComponentType().isBlank() ? "-" : "[Optional]");
+            String type = c.getComponentType().isBlank() ? "-" : c.getComponentType();
             System.out.printf("%-30.30s %-22.22s $%9.2f %-10.10s %-10.10s%n",
-                    c.getName(), c.getPrice(), c.getBrand, c.getRelease, c.getStock, id, type);
+                    c.getName(), c.getPrice(), c.getBrand(), c.getRelease(), c.getStock(), id, type);
         }
         System.out.println("\n==============================\nTotal: " + components.size() + " Components" + "\n=================================");
 
     }
 
     // Searches by Component Type
+
+    private static void searchByComponentType(ArrayList<Components> components, Scanner sc) {
+        if (components.isEmpty()) {
+            System.out.println("No data has been loaded");
+            return;
+        }
+        System.out.println("=======================================");
+        System.out.println("(1) CPU");
+        System.out.println("(2) RAM");
+        System.out.println("(3) Storage");
+        System.out.println("(4) GPU");
+        System.out.println("(5) PSU");
+        System.out.println("=======================================");
+        System.out.print("Enter a Number between 1-5 for Component Type: ");
+        String type = sc.nextLine().trim();
+        if (type.isEmpty()) {
+            System.out.println("Error, you must enter a component type between 1-5");
+            return;
+        }
+
+        String typeLower = type.toLowerCase(Locale.ROOT);
+
+        int count = 0;
+        System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
+                "id", "name", "type", "price", "brand", "release", "stock");
+        System.out.println("-".repeat(90));
+        for (Components c : components) {
+            if (!c.getComponentType().isBlank() &&
+                c.getComponentType().toLowerCase(Locale.ROOT).equals(typeLower)) {
+                String id = c.isRequired() ? "[Required]" : "[Optional]";
+                System.out.printf("%-30.30s %-22.22s %9.2f %-10.10s %-10.10s%n",
+                        c.getName(), c.getPrice(), c.getBrand(), c.getRelease(), c.getStock(), id, type);
+                count++;
+            }
+        }
+        if (count == 0) {
+            System.out.println("No Amount found for Component Type: " + type);
+        } else {
+            System.out.println("Results: " + count);
+        }
+    }
+
+    // Search By Release Year (placeholder for now)
+
+    private static void searchByReleaseYear(ArrayList<Components> components, Scanner sc) {
+
+    }
+
+    // Search By Price (placeholder for now)
+    private static void searchByPrice(ArrayList<Components> components, Scanner sc) {
+
+    }
+
+    // Export Most Expensive (placeholder for now)
+    private static void exportTopN(ArrayList<Components> components, Scanner sc) {
+
+    }
+
+    // Save All Components (placeholder for now)
+    private static void saveAllComponents(ArrayList<Components> components) {
+
+    }
+
+    // exports price stats (placeholder for now)
+    private static void exportPriceStats(ArrayList<Components> components) {
+
+    }
+
+    // Adds Components (placeholder for now)
+    private static void AddComponent(ArrayList<Components> components, Scanner sc) {
+
+    }
+
+
 
 
 
