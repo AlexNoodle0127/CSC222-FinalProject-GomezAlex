@@ -204,7 +204,9 @@ public class Main {
         System.out.println("(5) PSU");
         System.out.println("=======================================");
         System.out.print("Enter a Number between 1-5 for Component Type: ");
+
         String type = sc.nextLine().trim();
+
         if (type.isEmpty()) {
             System.out.println("Error, you must enter a component type between 1-5");
             return;
@@ -215,6 +217,7 @@ public class Main {
         int count = 0;
         System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
                 "id", "name", "type", "price", "brand", "release", "stock");
+
         System.out.println("-".repeat(90));
         for (Components c : components) {
             if (!c.getComponentType().isBlank() &&
@@ -235,6 +238,52 @@ public class Main {
     // Search By Release Year (placeholder for now)
 
     private static void searchByReleaseYear(ArrayList<Components> components, Scanner sc) {
+        if (components.isEmpty()) {
+            System.out.println("No data has been loaded");
+            return;
+        }
+
+        System.out.println("====================================================");
+        System.out.println("(1) 2020-2026");
+        System.out.println("(2) 2016-2019");
+        System.out.println("(3) 2010-2015");
+        System.out.println("(4) 2006-2009");
+        System.out.println("(5) 2000-2005");
+        System.out.println("(6) 1996-1999");
+        System.out.println("(7) 1990-1995");
+        System.out.println("====================================================");
+        System.out.println("Enter a number between 1-7");
+
+        String year = sc.nextLine().trim();
+
+        if (year.isEmpty()) {
+            System.out.println("Error, you must select 1-7 to search by year");
+            return;
+        }
+
+        String typeLower = year.toLowerCase(Locale.ROOT);
+
+        int count = 0;
+        System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
+                "id", "name", "type", "price", "brand", "release", "stock");
+
+        System.out.println("-".repeat(90));
+        for (Components c : components) {
+
+            if (!c.getRelease().isBlank() &&
+                c.getRelease().toLowerCase(Locale.ROOT).equals(typeLower)) {
+                String id = c.isRequired() ? "[Required]" : "[Optional]";
+                System.out.printf("%-30.30s %-22.22s %9.2f %-10.10s %-10.10s%n",
+                        c.getName(), c.getPrice(), c.getBrand(), c.getComponentType(), c.getStock(), id, year);
+                count++;
+            }
+        }
+
+        if (count == 0) {
+            System.out.println("Nothing was foud for that specific set of Years: " + year);
+        } else {
+            System.out.println("Results: " + count);
+        }
 
     }
 
