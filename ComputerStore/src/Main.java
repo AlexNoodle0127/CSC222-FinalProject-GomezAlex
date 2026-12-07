@@ -252,35 +252,87 @@ public class Main {
         System.out.println("(6) 1996-1999");
         System.out.println("(7) 1990-1995");
         System.out.println("====================================================");
-        System.out.println("Enter a number between 1-7");
+        int choice = readInt(sc, "enter a number between 1-7: ");
 
-        String year = sc.nextLine().trim();
 
-        if (year.isEmpty()) {
-            System.out.println("Error, you must select 1-7 to search by year");
-            return;
+        int minYear;
+        int maxYear;
+        String years;
+
+        switch (choice) {
+            case 1 -> {
+                minYear = 2020;
+                maxYear = 2026;
+                years = "2020-2026";
+            }
+            case 2 -> {
+                minYear = 2016;
+                maxYear = 2019;
+                years = "2016-2019";
+            }
+            case 3 -> {
+                minYear = 2010;
+                maxYear = 2015;
+                years = "2010-2015";
+            }
+            case 4 -> {
+                minYear = 2006;
+                maxYear = 2009;
+                years = "2006-2009";
+            }
+            case 5 -> {
+                minYear = 2000;
+                maxYear = 2005;
+                years = "2000-2005";
+            }
+            case 6 -> {
+                minYear = 1996;
+                maxYear = 1999;
+                years = "1996-1999";
+            }
+            case 7 -> {
+                minYear = 1990;
+                maxYear = 1995;
+                years = "1990-1995";
+            }
+            default -> {
+                System.out.println("Error, you must select between 1-7 to search by year");
+                return;
+            }
+
         }
-
-        String typeLower = year.toLowerCase(Locale.ROOT);
 
         int count = 0;
         System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
                 "id", "name", "type", "price", "brand", "release", "stock");
 
         System.out.println("-".repeat(90));
-        for (Components c : components) {
 
-            if (!c.getRelease().isBlank() &&
-                c.getRelease().toLowerCase(Locale.ROOT).equals(typeLower)) {
-                String id = c.isRequired() ? "[Required]" : "[Optional]";
-                System.out.printf("%-30.30s %-22.22s %9.2f %-10.10s %-10.10s%n",
-                        c.getName(), c.getPrice(), c.getBrand(), c.getComponentType(), c.getStock(), id, year);
+        for (Components c : components) {
+            String releaseStr = c.getRelease();
+            if (releaseStr == null || releaseStr.isBlank()) {
+                continue;
+            }
+
+            int releaseYear;
+            try {
+                releaseYear = Integer.parseInt(releaseStr.trim());
+            } catch (NumberFormatException e) {
+                continue;
+            }
+
+            if (releaseYear >= minYear && releaseYear <= maxYear) {
+                String type = (c.getComponentType() == null || c.getComponentType().isBlank())
+                        ? "-" : c.getComponentType();
+                System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
+                        c.getName(), c.getPrice(), c.getBrand(), type, c.getStock());
                 count++;
             }
         }
 
+
         if (count == 0) {
-            System.out.println("Nothing was foud for that specific set of Years: " + year);
+            System.out.println("Nothing was foud for that specific set of Years: " + choice);
         } else {
             System.out.println("Results: " + count);
         }
@@ -309,6 +361,9 @@ public class Main {
 
     // Adds Components (placeholder for now)
     private static void AddComponent(ArrayList<Components> components, Scanner sc) {
+        if (components.isEmpty()) {
+
+        }
 
     }
 
