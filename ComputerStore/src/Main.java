@@ -128,6 +128,8 @@ public class Main {
             System.out.println("Could not find file: " + path);
             return list;
         }
+
+
         try (Scanner file = new Scanner(f, "UTF-8")) {
             boolean firstLine = true;
             while (file.hasNextLine()) {
@@ -152,6 +154,7 @@ public class Main {
                 String stock = p[6].trim();
                 if (name.isEmpty() || type.isEmpty()) continue;
 
+
                 double price;
                 try {
                     price = Double.parseDouble(priceStr);
@@ -159,6 +162,7 @@ public class Main {
                 } catch (NumberFormatException e) {
                     continue;
                 }
+                list.add (new Components(id, name, type, price, brand, release, stock));
             }
 
         } catch (FileNotFoundException e) {
@@ -176,14 +180,13 @@ public class Main {
             System.out.println("No data has been loaded");
             return;
         }
-        System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
+        System.out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
                 "id", "name", "type", "price", "brand", "release", "stock");
         System.out.println("-".repeat(90));
+
         for (Components c : components) {
-            String id = c.isRequired() ? "[Required]" : (c.getComponentType().isBlank() ? "-" : "[Optional]");
-            String type = c.getComponentType().isBlank() ? "-" : c.getComponentType();
-            System.out.printf("%-30.30s %-22.22s $%9.2f %-10.10s %-10.10s%n",
-                    c.getName(), c.getPrice(), c.getBrand(), c.getRelease(), c.getStock(), id, type);
+            System.out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                    c.getID(), c.getName(), c.getComponentType(), c.getPrice(), c.getBrand(), c.getRelease(), c.getStock());
         }
         System.out.println("\n==============================\nTotal: " + components.size() + " Components" + "\n=================================");
 
@@ -214,17 +217,25 @@ public class Main {
 
         String typeLower = type.toLowerCase(Locale.ROOT);
 
+        String typeChosen = switch (typeLower) {
+            case "1", "cpu" -> "cpu";
+            case "2", "ram" -> "ram";
+            case "3", "storage" -> "storage";
+            case "4", "gpu" -> "gpu";
+            case "5", "psu" -> "psu";
+            default -> typeLower;
+        };
+
         int count = 0;
-        System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
+        System.out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
                 "id", "name", "type", "price", "brand", "release", "stock");
 
         System.out.println("-".repeat(90));
         for (Components c : components) {
             if (!c.getComponentType().isBlank() &&
-                c.getComponentType().toLowerCase(Locale.ROOT).equals(typeLower)) {
-                String id = c.isRequired() ? "[Required]" : "[Optional]";
-                System.out.printf("%-30.30s %-22.22s %9.2f %-10.10s %-10.10s%n",
-                        c.getName(), c.getPrice(), c.getBrand(), c.getRelease(), c.getStock(), id, type);
+                c.getComponentType().toLowerCase(Locale.ROOT).equals(typeChosen)) {
+                System.out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                        c.getID(), c.getName(), c.getComponentType(), c.getPrice(), c.getBrand(), c.getRelease(), c.getStock());
                 count++;
             }
         }
