@@ -246,7 +246,7 @@ public class Main {
         }
     }
 
-    // Search By Release Year (placeholder for now)
+    // Search By Release Year
 
     private static void searchByReleaseYear(ArrayList<Components> components, Scanner sc) {
         if (components.isEmpty()) {
@@ -314,7 +314,7 @@ public class Main {
         }
 
         int count = 0;
-        System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
+        System.out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
                 "id", "name", "type", "price", "brand", "release", "stock");
 
         System.out.println("-".repeat(90));
@@ -335,8 +335,8 @@ public class Main {
             if (releaseYear >= minYear && releaseYear <= maxYear) {
                 String type = (c.getComponentType() == null || c.getComponentType().isBlank())
                         ? "-" : c.getComponentType();
-                System.out.printf("%-30.30s %-22.22s %10s %-10.10s %-10.10s%n",
-                        c.getName(), c.getPrice(), c.getBrand(), type, c.getStock());
+                System.out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                        c.getID(), c.getName(), c.getComponentType(),c.getPrice(),c.getBrand(),c.getRelease(),c.getStock());
                 count++;
             }
         }
