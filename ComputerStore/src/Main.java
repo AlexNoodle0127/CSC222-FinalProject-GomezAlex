@@ -350,8 +350,47 @@ public class Main {
 
     }
 
-    // Search By Price (placeholder for now)
+    // Search By Price (Filters by least or most expensive)
     private static void searchByPrice(ArrayList<Components> components, Scanner sc) {
+        if (components.isEmpty()) {
+            System.out.println("No data has been loaded");
+            return;
+        }
+        System.out.println("=======================================");
+        System.out.println("(1) Filter Starting From Least Expensive");
+        System.out.println("(2) Filter Starting From Most Expensive");
+        System.out.println("=======================================");
+        int choice = readInt(sc,"Enter a Number between 1-2: ");
+
+        if (choice != 1 && choice != 2) {
+            System.out.println("You must select either 1 or 2");
+            return;
+        }
+
+        ArrayList<Components> componentsFiltered = new ArrayList<>(components);
+
+        if (choice == 1) {
+            componentsFiltered.sort((highest, lowest) -> Double.compare(highest.getPrice(), lowest.getPrice()));
+
+        } else {
+            componentsFiltered.sort((highest, lowest) -> Double.compare(lowest.getPrice(), highest.getPrice()));
+        }
+
+        System.out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                "id", "name", "type", "price", "brand", "release", "stock");
+
+        System.out.println("-".repeat(90));
+
+        for (Components c : componentsFiltered) {
+            String type = (c.getComponentType() == null || c.getComponentType().isBlank())
+                    ? "-" : c.getComponentType();
+            System.out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                    c.getID(), c.getName(), c.getComponentType(),c.getPrice(),c.getBrand(),c.getRelease(),c.getStock());
+        }
+
+        System.out.println("======================================");
+        System.out.println("Filtering by price done");
+        System.out.println("======================================");
 
     }
 
