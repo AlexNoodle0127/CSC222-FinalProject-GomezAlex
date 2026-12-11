@@ -50,10 +50,11 @@ public class Main {
                 case 2 -> searchByComponentType(components, sc);
                 case 3 -> searchByReleaseYear(components, sc);
                 case 4 -> searchByPrice(components, sc);
-                case 5 -> exportTopN(components, sc);
-                case 6 -> saveAllComponents(components);
-                case 7 -> exportPriceStats(components);
-                case 8 -> AddComponent(components, sc);
+                case 5 -> exportTop(components, sc);
+                case 6 -> exportByYear(components,sc);
+                case 7 -> saveAllComponents(components);
+                case 8 -> exportPriceStats(components);
+                case 9 -> AddComponent(components, sc);
                 case 0 -> System.out.println("Exiting program...");
                 default -> System.out.println("Please choose an option between 0 and 7");
             }
@@ -94,9 +95,10 @@ public class Main {
         System.out.println("(3) Search By Release Year");
         System.out.println("(4) Search by Price");
         System.out.println("(5) Export Most Expensive");
-        System.out.println("(6) Export All Components");
-        System.out.println("(7) Export Price Stats");
-        System.out.println("(8) Add Component");
+        System.out.println("(6) Export by Release Year");
+        System.out.println("(7) Export All Components");
+        System.out.println("(8) Export Price Stats");
+        System.out.println("(9) Add Component");
         System.out.println("(0) Exit");
         System.out.println("=============================================");
     }
@@ -206,7 +208,7 @@ public class Main {
         System.out.println("(4) GPU");
         System.out.println("(5) PSU");
         System.out.println("=======================================");
-        System.out.print("Enter a Number between 1-5 for Component Type: ");
+        System.out.print("Enter a Number between 1-5 for Component Type <> > ");
 
         String type = sc.nextLine().trim();
 
@@ -263,7 +265,7 @@ public class Main {
         System.out.println("(6) 1996-1999");
         System.out.println("(7) 1990-1995");
         System.out.println("====================================================");
-        int choice = readInt(sc, "enter a number between 1-7: ");
+        int choice = readInt(sc, "enter a number between 1-7 <> > ");
 
 
         int minYear;
@@ -360,7 +362,7 @@ public class Main {
         System.out.println("(1) Filter Starting From Least Expensive");
         System.out.println("(2) Filter Starting From Most Expensive");
         System.out.println("=======================================");
-        int choice = readInt(sc,"Enter a Number between 1-2: ");
+        int choice = readInt(sc,"Enter a Number between 1-2 <> > ");
 
         if (choice != 1 && choice != 2) {
             System.out.println("You must select either 1 or 2");
@@ -394,13 +396,146 @@ public class Main {
 
     }
 
-    // Export Most Expensive (placeholder for now)
-    private static void exportTopN(ArrayList<Components> components, Scanner sc) {
+    // Export Most Expensive to least and outputs avg price of all Components
+    private static void exportTop(ArrayList<Components> components, Scanner sc) {
+
+        if (components.isEmpty()) {
+            System.out.println("No data has been loaded");
+            return;
+        }
+        Path finalPath = Paths.get(OUTPUT_PATH, "MostExpensiveComponents" + ".txt");
+        ArrayList<Components> sortedComponents = new ArrayList<>(components);
+
+        sortedComponents.sort((highest, lowest) -> Double.compare(lowest.getPrice(), highest.getPrice()));
+
+        double totalAmount = 0.0;
+        int count = 0;
+
+        try (PrintWriter out = new PrintWriter(Files.newBufferedWriter(finalPath))) {
+
+            out.println("============================================================");
+            out.println("Most Expensive Components");
+            out.println("============================================================");
+
+            out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                    "Id", "name", "type", "price", "brand", "release", "stock");
+            out.println("===========================================================");
+
+
+            for (Components c: sortedComponents) {
+                String type = (c.getComponentType() == null || c.getComponentType().isBlank())
+                        ? "-" : c.getComponentType();
+                out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                        c.getID(), c.getName(), c.getComponentType(), c.getPrice(), c.getBrand(),c.getRelease(),c.getStock());
+
+                totalAmount += c.getPrice();
+                count++;
+            }
+
+            double averagePrice = totalAmount / count;
+
+            out.println("===================================================");
+            out.printf("Total Value of all Components in the store: $.2f%n",totalAmount);
+            out.printf("Average price of all Components",averagePrice);
+            out.println("===================================================");
+
+            System.out.print("Export Successful, saved to Path: " + finalPath);
+
+        } catch (IOException e) {
+            System.out.println("Error writing to path: " + e.getMessage());
+        }
+
 
     }
 
+    private static void exportByYear(ArrayList<Components> components, Scanner sc) {
+
+        if (components.isEmpty()) {
+            System.out.println("no data has been loaded.");
+            return;
+        }
+
+        Path finalPath = Paths.get(OUTPUT_PATH, "ComponentsByYear" + ".txt");
+
+        System.out.println("============================================");
+        int minYear = readInt(sc,"Enter the minimum year you want to filter by <> > ");
+        System.out.println("============================================");
+        int maxYear = readInt(sc,"Enter the maximum year you want to filter by <> > ");
+        System.out.println("============================================");
+
+        int count = 0;
+
+        try (PrintWriter out = new PrintWriter(Files.newBufferedWriter(finalPath))) {
+
+            out.println("=====================================================");
+            out.println("Components filtered from " + minYear + " To " + maxYear);
+            out.println("=====================================================");
+
+            out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                    "id", "name", "type", "price", "brand", "release", "stock");
+            out.println("-".repeat(90));
+
+
+
+            for (Components c : components) {
+                String releaseStr = c.getRelease();
+                if (releaseStr == null || releaseStr.isBlank()) {
+                    continue;
+                }
+
+                int releaseYear;
+                try {
+                    releaseYear = Integer.parseInt(releaseStr.trim());
+                } catch (NumberFormatException e) {
+                    continue;
+                }
+
+                if (releaseYear >= minYear && releaseYear <= maxYear) {
+                    String type = (c.getComponentType() == null || c.getComponentType().isBlank())
+                            ? "-" : c.getComponentType();
+                    out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                            c.getID(), c.getName(), c.getComponentType(),c.getPrice(),c.getBrand(),c.getRelease(),c.getStock());
+                    count++;
+                }
+            }
+
+            System.out.println("====================================================");
+            System.out.println("Exported successfully to path: " + finalPath);
+            System.out.println("====================================================");
+
+
+        } catch (IOException e) {
+            System.out.println("error writing to path: " + e.getMessage());
+        }
+
+    }
     // Save All Components (placeholder for now)
     private static void saveAllComponents(ArrayList<Components> components) {
+
+        if (components.isEmpty()) {
+            System.out.println("no data has been loaded.");
+            return;
+        }
+
+        Path finalPath = Paths.get(OUTPUT_PATH, "All Components" + ".txt");
+        int count = 0;
+
+        try (PrintWriter out = new PrintWriter(Files.newBufferedWriter(finalPath))) {
+
+            out.println("==========================================================");
+            out.println("All Computer Components in Computer Hardware Store");
+            out.println("==========================================================");
+
+            out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                    "id", "name", "type", "price", "brand", "release", "stock");
+            out.println("-".repeat(90));
+
+            
+
+        } catch (IOException e) {
+                System.out.println("error writing to path: " + e.getMessage());
+            }
+        }
 
     }
 
