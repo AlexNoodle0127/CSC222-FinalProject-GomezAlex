@@ -1,0 +1,708 @@
+==========================================================
+All Computer Components in Computer Hardware Store
+==========================================================
+id       name                       type       price      brand        release    stock   
+------------------------------------------------------------------------------------------
+1        GeForce GTX 980 Ti         GPU        89.99      Nvidia       2015       1       
+2        GeForce GTX 980            GPU        69.99      Nvidia       2014       1       
+3        GeForce GTX 970            GPU        49.99      Nvidia       2014       1       
+4        GeForce GTX 960            GPU        29.99      Nvidia       2014       1       
+5        GeForce GTX Titan X        GPU        79.99      Nvidia       2015       1       
+6        GeForce GTX 780 Ti         GPU        49.99      Nvidia       2013       1       
+7        GeForce GTX 780            GPU        39.99      Nvidia       2013       1       
+8        GeForce GTX 770            GPU        29.99      Nvidia       2013       1       
+9        GeForce GTX 760            GPU        24.99      Nvidia       2013       1       
+10       GeForce GTX 750 Ti         GPU        19.99      Nvidia       2014       1       
+11       GeForce GT 730             GPU        9.99       Nvidia       2014       1       
+12       GeForce GTX Titan          GPU        39.99      Nvidia       2013       1       
+13       GeForce GTX 690            GPU        39.99      Nvidia       2012       1       
+14       GeForce GTX 680            GPU        29.99      Nvidia       2012       1       
+15       GeForce GTX 670            GPU        19.99      Nvidia       2012       1       
+16       GeForce GTX 660            GPU        14.99      Nvidia       2012       1       
+17       GeForce GTX 650 Ti         GPU        9.99       Nvidia       2012       1       
+18       GeForce GTX 650            GPU        7.99       Nvidia       2012       1       
+19       GeForce GT 630             GPU        4.99       Nvidia       2012       1       
+20       GeForce GTX 590            GPU        29.99      Nvidia       2011       1       
+21       GeForce GTX 580            GPU        19.99      Nvidia       2010       1       
+22       GeForce GTX 570            GPU        17.99      Nvidia       2010       1       
+23       GeForce GTX 560 Ti         GPU        14.99      Nvidia       2011       1       
+24       GeForce GTX 560            GPU        12.99      Nvidia       2011       1       
+25       GeForce GTX 550 Ti         GPU        9.99       Nvidia       2011       1       
+26       GeForce GT 530             GPU        4.99       Nvidia       2011       1       
+27       GeForce GTX 480            GPU        19.99      Nvidia       2010       1       
+28       GeForce GTX 470            GPU        14.99      Nvidia       2010       1       
+29       GeForce GTX 465            GPU        9.99       Nvidia       2010       1       
+30       GeForce GTX 460            GPU        7.99       Nvidia       2010       1       
+31       GeForce GTS 450            GPU        4.99       Nvidia       2010       1       
+32       GeForce GT 430             GPU        3.99       Nvidia       2010       1       
+33       GeForce GTX 295            GPU        19.99      Nvidia       2009       1       
+34       GeForce GTX 285            GPU        14.99      Nvidia       2009       1       
+35       GeForce GTX 280            GPU        12.99      Nvidia       2008       1       
+36       GeForce GTX 275            GPU        9.99       Nvidia       2009       1       
+37       GeForce GTX 260            GPU        7.99       Nvidia       2008       1       
+38       GeForce GTS 250            GPU        4.99       Nvidia       2009       1       
+39       GeForce GT 230             GPU        2.99       Nvidia       2009       1       
+40       GeForce 210                GPU        0.99       Nvidia       2009       1       
+41       GeForce 9800 GTX           GPU        19.99      Nvidia       2008       1       
+42       GeForce 9800 GT            GPU        17.99      Nvidia       2008       1       
+43       GeForce 9600 GTX           GPU        14.99      Nvidia       2009       1       
+44       GeForce 9600 GT            GPU        12.99      Nvidia       2008       1       
+45       GeForce 9600 GS            GPU        9.99       Nvidia       2008       1       
+46       GeForce 9500 GT            GPU        7.99       Nvidia       2008       1       
+47       GeForce 9400 GT            GPU        4.99       Nvidia       2008       1       
+48       GeForce 9300 GE            GPU        2.99       Nvidia       2008       1       
+49       GeForce 8800 Ultra         GPU        29.99      Nvidia       2007       1       
+50       GeForce 8800 GTX           GPU        24.99      Nvidia       2006       1       
+51       GeForce 8800 GTS           GPU        19.99      Nvidia       2007       1       
+52       GeForce 8800 GT            GPU        14.99      Nvidia       2007       1       
+53       GeForce 8600 GT            GPU        9.99       Nvidia       2007       1       
+54       GeForce 8300               GPU        4.99       Nvidia       2008       1       
+55       GeForce 7900 GTX           GPU        19.99      Nvidia       2006       1       
+56       GeForce 7900 GT            GPU        17.99      Nvidia       2006       1       
+57       GeForce 7800 GTX           GPU        14.99      Nvidia       2005       1       
+58       GeForce 7800 GT            GPU        12.99      Nvidia       2005       1       
+59       GeForce 7600 GT            GPU        9.99       Nvidia       2006       1       
+60       GeForce 7300 GT            GPU        4.99       Nvidia       2006       1       
+61       GeForce 6800 Ultra         GPU        19.99      Nvidia       2004       1       
+62       GeForce 6800 GT            GPU        17.99      Nvidia       2004       1       
+63       GeForce 6800 GS            GPU        14.99      Nvidia       2005       1       
+64       GeForce 6800               GPU        12.99      Nvidia       2004       1       
+65       GeForce 6600 GT            GPU        9.99       Nvidia       2004       1       
+66       GeForce 6600               GPU        9.99       Nvidia       2004       1       
+67       GeForce 6500               GPU        9.99       Nvidia       2005       1       
+68       GeForce 6200               GPU        4.99       Nvidia       2004       1       
+69       GeForce FX 5950 Ultra      GPU        49.99      Nvidia       2003       1       
+70       GeForce FX 5900 Ultra      GPU        44.99      Nvidia       2003       1       
+71       GeForce FX 5900            GPU        39.99      Nvidia       2003       1       
+72       GeForce FX 5800 Ultra      GPU        34.99      Nvidia       2003       1       
+73       GeForce FX 5800            GPU        34.99      Nvidia       2003       1       
+74       GeForce FX 5700 Ultra      GPU        29.99      Nvidia       2003       1       
+75       GeForce FX 5700            GPU        24.99      Nvidia       2003       1       
+76       GeForce FX 5600 Ultra      GPU        19.99      Nvidia       2003       1       
+77       GeForce FX 5600            GPU        19.99      Nvidia       2003       1       
+78       GeForce FX 5500            GPU        14.99      Nvidia       2004       1       
+79       GeForce4 Ti 4800           GPU        29.99      Nvidia       2003       1       
+80       GeForce4 Ti 4600           GPU        24.99      Nvidia       2002       1       
+81       GeForce4 Ti 4400           GPU        19.99      Nvidia       2002       1       
+82       GeForce4 Ti 4200           GPU        14.99      Nvidia       2002       1       
+83       GeForce4 MX 460            GPU        9.99       Nvidia       2002       1       
+84       GeForce4 MX 440            GPU        9.99       Nvidia       2002       1       
+85       GeForce4 MX 420            GPU        4.99       Nvidia       2002       1       
+86       GeForce3 Ti500             GPU        24.99      Nvidia       2001       1       
+87       GeForce3                   GPU        19.99      Nvidia       2001       1       
+88       GeForce3 Ti200             GPU        14.99      Nvidia       2001       1       
+89       GeForce2 Ultra             GPU        19.99      Nvidia       2000       1       
+90       GeForce2 Ti                GPU        14.99      Nvidia       2001       1       
+91       GeForce2 GTS               GPU        9.99       Nvidia       2000       1       
+92       GeForce2 MX                GPU        4.99       Nvidia       2000       1       
+93       GeForce 256 SDR            GPU        9.99       Nvidia       1999       1       
+94       GeForce 256 DDR            GPU        14.99      Nvidia       1999       1       
+95       Riva TNT2 Ultra            GPU        29.99      Nvidia       1999       1       
+96       Riva TNT2                  GPU        24.99      Nvidia       1999       1       
+97       Riva Vanta                 GPU        19.99      Nvidia       1999       1       
+98       Riva TNT                   GPU        14.99      Nvidia       1998       1       
+99       Riva 128                   GPU        9.99       Nvidia       1997       1       
+100      STG-2000                   GPU        6.99       Nvidia       1995       1       
+101      GeForce GTX 1080 Ti        GPU        181.99     Nvidia       2017       1       
+102      GeForce GTX Titan XP       GPU        199.99     Nvidia       2017       1       
+103      GeForce GTX Tian V         GPU        299.99     Nvidia       2017       1       
+104      GeForce GTX 1080           GPU        169.99     Nvidia       2016       1       
+105      GeForce GTX 1070 Ti        GPU        149.99     Nvidia       2017       1       
+106      GeForce GTX 1070           GPU        129.99     Nvidia       2016       1       
+107      GeForce GTX 1060           GPU        109.99     Nvidia       2016       1       
+108      GeForce GTX 1050 Ti        GPU        59.99      Nvidia       2017       1       
+109      GeForce GT 1030            GPU        29.99      Nvidia       2017       1       
+110      GeForce GTX Titan X (Pascal) GPU        179.99     Nvidia       2016       1       
+111      GeForce RTX 2080 Ti        GPU        229.99     Nvidia       2018       1       
+112      GeForce RTX 2080           GPU        199.99     Nvidia       2018       1       
+113      GeForce RTX 2080 Super     GPU        209.99     Nvidia       2019       1       
+114      GeForce RTX 2070 Super     GPU        179.99     Nvidia       2019       1       
+115      GeForce RTX 2070           GPU        149.99     Nvidia       2018       1       
+116      GeForce RTX 2060 Super     GPU        129.99     Nvidia       2019       1       
+117      GeForce RTX 2060           GPU        109.99     Nvidia       2018       1       
+118      GeForce Titan RTX          GPU        349.99     Nvidia       2018       1       
+119      GeForce GTX 1660 Ti        GPU        129.99     Nvidia       2019       1       
+120      GeForce GTX 1660 Super     GPU        109.99     Nvidia       2019       1       
+121      GeForce GTX 1660           GPU        99.99      Nvidia       2019       1       
+122      GeForce GTX 1650 Super     GPU        79.99      Nvidia       2019       1       
+123      GeForce GTX 1650           GPU        69.99      Nvidia       2019       1       
+124      GeForce GTX 1630           GPU        49.99      Nvidia       2022       1       
+125      GeForce RTX 3090 Ti        GPU        599.99     Nvidia       2022       1       
+126      GeForce RTX 3090           GPU        499.99     Nvidia       2020       1       
+127      GeForce RTX 3080 Ti        GPU        449.99     Nvidia       2021       1       
+128      GeForce RTX 3080           GPU        399.99     Nvidia       2020       1       
+129      GeForce RTX 3070 Ti        GPU        349.99     Nvidia       2021       1       
+130      GeForce RTX 3070           GPU        299.99     Nvidia       2020       1       
+131      GeForce RTX 3060 Ti        GPU        279.99     Nvidia       2020       1       
+132      GeForce RTX 3060           GPU        249.99     Nvidia       2020       1       
+133      GeForce RTX 3050           GPU        199.99     Nvidia       2022       1       
+134      Radeon RX 6950 XT          GPU        499.99     AMD          2022       1       
+135      Radeon RX 6900 XT          GPU        449.99     AMD          2020       1       
+136      Radeon RX 6800 XT          GPU        399.99     AMD          2020       1       
+137      Radeon RX 6800             GPU        349.99     AMD          2020       1       
+138      Radeon RX 6750 XT          GPU        329.99     AMD          2022       1       
+139      Radeon RX 6700 XT          GPU        299.99     AMD          2021       1       
+140      Radeon RX 6700             GPU        279.99     AMD          2020       1       
+141      Radeon RX 6600 XT          GPU        229.99     AMD          2021       1       
+142      Radeon RX 6600             GPU        199.99     AMD          2021       1       
+143      Radeon RX 6500 XT          GPU        169.99     AMD          2022       1       
+144      Radeon RX 6400             GPU        109.99     AMD          2022       1       
+145      Radeon RX 5700 XT          GPU        174.99     AMD          2019       1       
+146      Radeon RX 5700             GPU        149.99     AMD          2019       1       
+147      Radeon RX 5600 XT          GPU        119.99     AMD          2020       1       
+148      Radeon RX 5600             GPU        99.99      AMD          2020       1       
+149      Radeon RX 5500 XT          GPU        79.99      AMD          2019       1       
+150      Radeon RX 5500             GPU        59.99      AMD          2019       1       
+151      Radeon VII                 GPU        299.99     AMD          2019       1       
+152      Radeon RX Vega 64          GPU        249.99     AMD          2017       1       
+153      Radeon RX Vega 56          GPU        199.99     AMD          2017       1       
+154      Radeon RX 590              GPU        179.99     AMD          2018       1       
+155      Radeon RX 580              GPU        149.99     AMD          2017       1       
+156      Radeon RX 570              GPU        129.99     AMD          2017       1       
+157      Radeon RX 560              GPU        79.99      AMD          2017       1       
+158      Radeon RX 550              GPU        49.99      AMD          2017       1       
+159      Radeon RX 480              GPU        129.99     AMD          2016       1       
+160      Radeon RX 470              GPU        99.99      AMD          2016       1       
+161      Radeon RX 460              GPU        79.99      AMD          2016       1       
+162      Radeon R7 450              GPU        49.99      AMD          2016       1       
+163      Radeon R9 Fury             GPU        99.99      AMD          2015       1       
+164      Radeon R9 Nano             GPU        79.99      AMD          2015       1       
+165      Radeon R9 390X             GPU        69.99      AMD          2015       1       
+166      Radeon R9 390              GPU        59.99      AMD          2015       1       
+167      Radeon R9 380X             GPU        49.99      AMD          2015       1       
+168      Radeon R9 380              GPU        44.99      AMD          2015       1       
+169      Radeon R9 370X             GPU        39.99      AMD          2015       1       
+170      Radeon R9 370              GPU        34.99      AMD          2015       1       
+171      Radeon R7 350              GPU        29.99      AMD          2016       1       
+172      Radeon R9 290X             GPU        89.99      AMD          2013       1       
+173      Radeon R9 290              GPU        79.99      AMD          2013       1       
+174      Radeon R9 285              GPU        69.99      AMD          2014       1       
+175      Radeon R9 280X             GPU        59.99      AMD          2013       1       
+176      Radeon R9 270X             GPU        49.99      AMD          2013       1       
+177      Radeon R7 260X             GPU        39.99      AMD          2013       1       
+178      Radeon R7 250              GPU        29.99      AMD          2013       1       
+179      Radeon HD 8990             GPU        79.99      AMD          2013       1       
+180      Radeon HD 8970             GPU        74.99      AMD          2013       1       
+181      Radeon HD 8770             GPU        69.99      AMD          2013       1       
+182      Radeon HD 8670             GPU        59.99      AMD          2013       1       
+183      Radeon HD 8570             GPU        49.99      AMD          2013       1       
+184      Radeon HD 7990             GPU        99.99      AMD          2013       1       
+185      Radeon HD 7970             GPU        84.99      AMD          2011       1       
+186      Radeon HD 7950             GPU        79.99      AMD          2012       1       
+187      Radeon HD 7870 XT          GPU        69.99      AMD          2012       1       
+188      Radeon HD 7790             GPU        59.99      AMD          2013       1       
+189      Radeon HD 7770             GPU        54.99      AMD          2012       1       
+190      Radeon HD 7750             GPU        49.99      AMD          2012       1       
+191      Radeon HD 7670             GPU        39.99      AMD          2012       1       
+192      Radeon HD 7570             GPU        34.99      AMD          2012       1       
+193      Radeon HD 6990             GPU        79.99      AMD          2011       1       
+194      Radeon HD 6970             GPU        74.99      AMD          2010       1       
+195      Radeon HD 6950             GPU        69.99      AMD          2010       1       
+196      Radeon HD 6870             GPU        64.99      AMD          2010       1       
+197      Radeon HD 6850             GPU        59.99      AMD          2010       1       
+198      Radeon HD 6790             GPU        54.99      AMD          2011       1       
+199      Radeon HD 6770             GPU        49.99      AMD          2011       1       
+200      Radeon HD 6670             GPU        44.99      AMD          2011       1       
+201      Radeon HD 6570             GPU        39.99      AMD          2011       1       
+202      Radeon HD 5970             GPU        74.99      AMD          2009       1       
+203      Radeon HD 5870             GPU        69.99      AMD          2009       1       
+204      Radeon HD 5850             GPU        59.99      AMD          2009       1       
+205      Radeon HD 5770             GPU        54.99      AMD          2009       1       
+206      Radeon HD 5750             GPU        49.99      AMD          2009       1       
+207      Radeon HD 5670             GPU        39.99      AMD          2010       1       
+208      Radeon HD 5570             GPU        29.99      AMD          2010       1       
+209      Radeon HD 4890             GPU        69.99      AMD          2009       1       
+210      Radeon HD 4870             GPU        64.99      AMD          2008       1       
+211      Radeon HD 4850             GPU        59.99      AMD          2008       1       
+212      Radeon HD 4770             GPU        54.99      AMD          2009       1       
+213      Radeon HD 4750             GPU        49.99      AMD          2009       1       
+214      Radeon HD 4670             GPU        44.99      AMD          2008       1       
+215      Radeon HD 4570             GPU        39.99      AMD          2008       1       
+216      Radeon HD 3870             GPU        59.99      AMD          2007       1       
+217      Radeon HD 3850             GPU        54.99      AMD          2007       1       
+218      Radeon HD 3750             GPU        49.99      AMD          2008       1       
+219      Radeon HD 3570             GPU        29.99      AMD          2010       1       
+220      Radeon HD 3470             GPU        19.99      AMD          2008       1       
+221      Radeon HD 2900 XT          GPU        49.99      AMD          2007       1       
+222      Radeon HD 2900 GT          GPU        39.99      AMD          2007       1       
+223      Radeon HD 2600 XT          GPU        34.99      AMD          2007       1       
+224      Radeon HD 2400 XT          GPU        29.99      AMD          2007       1       
+225      Radeon HD 2350             GPU        24.99      AMD          2007       1       
+226      Radeon X1950 XTX           GPU        59.99      ATI          2006       1       
+227      Radeon X1950 XT            GPU        54.99      ATI          2006       1       
+228      Radeon X1900 XTX           GPU        49.99      ATI          2006       1       
+229      Radeon X1900 XT            GPU        44.99      ATI          2006       1       
+230      Radeon X1900 GT            GPU        39.99      ATI          2006       1       
+231      Radeon X1800 XT            GPU        34.99      ATI          2005       1       
+232      Radeon X1650 XT            GPU        29.99      ATI          2006       1       
+233      Radeon X1600 XT            GPU        24.99      ATI          2005       1       
+234      Radeon X1300 XT            GPU        19.99      ATI          2006       1       
+235      Radeon X850 XT             GPU        49.99      ATI          2004       1       
+236      Radeon X800 XT             GPU        44.99      ATI          2004       1       
+237      Radeon X700                GPU        39.99      ATI          2005       1       
+238      Radeon 9800 XT             GPU        69.99      ATI          2003       1       
+239      Radeon 9800 XXL            GPU        64.99      ATI          2003       1       
+240      Radeon 9800 XL             GPU        59.99      ATI          2003       1       
+241      Radeon 9800                GPU        54.99      ATI          2003       1       
+242      Radeon 9700                GPU        49.99      ATI          2002       1       
+243      Radeon 9600 XT             GPU        44.99      ATI          2003       1       
+244      Radeon 9600                GPU        39.99      ATI          2003       1       
+245      Radeon 9500                GPU        34.99      ATI          2002       1       
+246      Radeon 9000                GPU        49.99      ATI          2002       1       
+247      Radeon 8500                GPU        39.99      ATI          2001       1       
+248      Radeon 340                 GPU        39.99      ATI          2002       1       
+249      Radeon 330                 GPU        34.99      ATI          2002       1       
+250      Radeon 320                 GPU        29.99      ATI          2002       1       
+251      Radeon 7500                GPU        34.99      ATI          2001       1       
+252      Radeon 7500 LE             GPU        29.99      ATI          2001       1       
+253      Radeon 7200                GPU        24.99      ATI          2000       1       
+254      Radeon 7100                GPU        19.99      ATI          2001       1       
+255      Radeon 7000                GPU        14.99      ATI          2001       1       
+256      Rage Fury MAXX             GPU        29.99      ATI          1999       1       
+257      Rage 128 Ultra             GPU        24.99      ATI          1999       1       
+258      Rage 128 PRo               GPU        19.99      ATI          1999       1       
+259      Rage XL                    GPU        14.99      ATI          1998       1       
+260      Rage Pro                   GPU        9.99       ATI          1997       1       
+261      3D Rage II                 GPU        19.99      ATI          1996       1       
+262      3D Rage                    GPU        14.99      ATI          1996       1       
+263      Mach 64 VT4                GPU        29.99      ATI          1998       1       
+264      Mach 64 VT2                GPU        24.99      ATI          1996       1       
+265      Mach 64 VT                 GPU        19.99      ATI          1995       1       
+266      Mach 64 CT                 GPU        14.99      ATI          1995       1       
+267      Mach 64 GX                 GPU        12.99      ATI          1994       1       
+268      Mach 64 CX                 GPU        9.99       ATI          1994       1       
+269      Mach 32                    GPU        6.99       ATI          1992       1       
+270      Mach 8                     GPU        4.99       ATI          1991       1       
+271      Voodoo1                    GPU        79.99      3dfx         1996       1       
+272      Voodoo2                    GPU        99.99      3dfx         1998       1       
+273      Voodoo Banshee             GPU        99.99      3dfx         1998       1       
+274      Voodoo3 2000               GPU        129.99     3dfx         1999       1       
+275      Voodoo3 3000               GPU        149.99     3dfx         1999       1       
+276      Voodoo3 3500               GPU        179.99     3dfx         1999       1       
+277      Voodoo4 4500               GPU        199.99     3dfx         2000       1       
+278      Voodoo5 5500               GPU        229.99     3dfx         2000       1       
+279      Ryzen 9 5950X              CPU        299.99     AMD          2020       1       
+280      Ryzen 9 5900X              CPU        249.99     AMD          2020       1       
+281      Ryzen 7 5800X3D            CPU        329.99     AMD          2022       1       
+282      Ryzen 7 5800XT             CPU        199.99     AMD          2024       1       
+283      Ryzen 7 5800X              CPU        179.99     AMD          2020       1       
+284      Ryzen 7 5800               CPU        169.99     AMD          2021       1       
+285      Ryzen 7 5700X3D            CPU        279.99     AMD          2024       1       
+286      Ryzen 7 5700X              CPU        149.99     AMD          2022       1       
+287      Ryzen 5 5600X3D            CPU        229.99     AMD          2022       1       
+288      Ryzen 5 5600X              CPU        129.99     AMD          2020       1       
+289      Ryzen 5 5600               CPU        99.99      AMD          2022       1       
+290      Ryzen 9 3950X              CPU        199.99     AMD          2019       1       
+291      Ryzen 9 3900X              CPU        179.99     AMD          2019       1       
+292      Ryzen 9 3900XT             CPU        189.99     AMD          2020       1       
+293      Ryzen 7 3800XT             CPU        159.99     AMD          2020       1       
+294      Ryzen 7 3800X              CPU        139.99     AMD          2019       1       
+295      Ryzen 7 3700X              CPU        109.99     AMD          2019       1       
+296      Ryzen 5 3600XT             CPU        99.99      AMD          2020       1       
+297      Ryzen 5 3600X              CPU        79.99      AMD          2019       1       
+298      Ryzen 5 3600               CPU        69.99      AMD          2019       1       
+299      Ryzen 5 3500X              CPU        49.99      AMD          2019       1       
+300      Ryzen 5 3500               CPU        39.99      AMD          2019       1       
+301      Ryzen 3 3300X              CPU        34.99      AMD          2020       1       
+302      Ryzen 3 3100               CPU        24.99      AMD          2020       1       
+303      Ryzen 7 2700X              CPU        99.99      AMD          2018       1       
+304      Ryzen 7 2700               CPU        79.99      AMD          2018       1       
+305      Ryzen 5 2600X              CPU        69.99      AMD          2018       1       
+306      Ryzen 5 2600               CPU        59.99      AMD          2018       1       
+307      Ryzen 3 2300X              CPU        39.99      AMD          2018       1       
+308      Ryzen 5 2400G              CPU        49.99      AMD          2018       1       
+309      Ryzen 3 2200G              CPU        29.99      AMD          2018       1       
+310      Ryzen 7 1800X              CPU        79.99      AMD          2017       1       
+311      Ryzen 7 1700X              CPU        69.99      AMD          2017       1       
+312      Ryzen 7 1700               CPU        59.99      AMD          2017       1       
+313      Ryzen 5 1600X              CPU        49.99      AMD          2017       1       
+314      Ryzen 5 1600               CPU        44.99      AMD          2017       1       
+315      Ryzen 5 1500X              CPU        39.99      AMD          2017       1       
+316      Ryzen 5 1400               CPU        34.99      AMD          2017       1       
+317      Ryzen 3 1300X              CPU        29.99      AMD          2017       1       
+318      Ryzen 3 1200               CPU        19.99      AMD          2017       1       
+319      FX-8170                    CPU        49.99      AMD          2012       1       
+320      FX-8150                    CPU        44.99      AMD          2011       1       
+321      FX-8140                    CPU        39.99      AMD          2012       1       
+322      FX-8120                    CPU        34.99      AMD          2011       1       
+323      FX-8100                    CPU        29.99      AMD          2012       1       
+324      FX-6200                    CPU        29.99      AMD          2012       1       
+325      FX-6130                    CPU        24.99      AMD          2012       1       
+326      FX-6120                    CPU        19.99      AMD          2011       1       
+327      FX-6100                    CPU        19.99      AMD          2012       1       
+328      FX-4170                    CPU        29.99      AMD          2011       1       
+329      FX-4150                    CPU        24.99      AMD          2012       1       
+330      FX-4130                    CPU        19.99      AMD          2012       1       
+331      FX-4120                    CPU        14.99      AMD          2012       1       
+332      FX-4100                    CPU        9.99       AMD          2012       1       
+333      Phenom II X6 1035T         CPU        19.99      AMD          2010       1       
+334      Phenom II X6 1045T         CPU        24.99      AMD          2010       1       
+335      Phenom II X6 1055T         CPU        27.99      AMD          2010       1       
+336      Phenom II X6 1065T         CPU        29.99      AMD          2010       1       
+337      Phenom II X6 1075T         CPU        32.99      AMD          2010       1       
+338      Phenom II X4 650T          CPU        14.99      AMD          2011       1       
+339      Phenom II X4 840T          CPU        16.99      AMD          2010       1       
+340      Phenom II X4 960T          CPU        19.99      AMD          2010       1       
+341      Phenom II X4 970           CPU        22.99      AMD          2010       1       
+342      Phenom II X4 920           CPU        19.99      AMD          2009       1       
+343      Phenom II X4 940           CPU        19.99      AMD          2009       1       
+344      Phenom II X3 740           CPU        19.99      AMD          2009       1       
+345      Phenom II X3 720           CPU        15.99      AMD          2009       1       
+346      Phenom II X3 710           CPU        12.99      AMD          2009       1       
+347      Phenom II X2 570           CPU        12.99      AMD          2010       1       
+348      Phenom II X2 560           CPU        9.99       AMD          2010       1       
+349      Phenom II X2 550           CPU        5.99       AMD          2010       1       
+350      Athlon X4 750              CPU        14.99      AMD          2013       1       
+351      Athlon X4 740              CPU        12.99      AMD          2012       1       
+352      Athlon X4 730              CPU        9.99       AMD          2012       1       
+353      Athlon X4 850              CPU        19.99      AMD          2015       1       
+354      Athlon X4 840              CPU        14.99      AMD          2014       1       
+355      Athlon X4 830              CPU        11.99      AMD          2015       1       
+356      Athlon X2 7850             CPU        24.99      AMD          2009       1       
+357      Athlon X2 7750             CPU        19.99      AMD          2008       1       
+358      Athlon X2 7550             CPU        14.99      AMD          2008       1       
+359      Athlon X2 7450             CPU        12.99      AMD          2008       1       
+360      Phenom X4 9950             CPU        29.99      AMD          2008       1       
+361      Phenom X4 9850             CPU        24.99      AMD          2008       1       
+362      Phenom X4 9750             CPU        19.99      AMD          2008       1       
+363      Phenom X4 9650             CPU        14.99      AMD          2008       1       
+364      Phenom X4 9600             CPU        12.99      AMD          2007       1       
+365      Phenom X4 9500             CPU        9.99       AMD          2007       1       
+366      Athlon 64 X2 6000+         CPU        19.99      AMD          2008       1       
+367      Athlon 64 X2 5800+         CPU        17.99      AMD          2008       1       
+368      Athlon 64 X2 5600+         CPU        14.99      AMD          2008       1       
+369      Athlon 64 X2 5400+         CPU        12.99      AMD          2008       1       
+370      Athlon 64 X2 5200+         CPU        9.99       AMD          2007       1       
+371      Athlon 64 X2 5000+         CPU        7.99       AMD          2007       1       
+372      Athlon 64 X2 4800+         CPU        6.99       AMD          2006       1       
+373      Athlon 64 X2 4600+         CPU        6.99       AMD          2006       1       
+374      Athlon 64 X2 4400+         CPU        5.99       AMD          2006       1       
+375      Athlon 64 X2 4200+         CPU        4.99       AMD          2006       1       
+376      Athlon 64 X2 4000+         CPU        4.99       AMD          2006       1       
+377      Athlon 64 X2 3600+         CPU        3.99       AMD          2006       1       
+378      Athlon 64 X2 4800+         CPU        7.99       AMD          2005       1       
+379      Athlon 64 X2 4600+         CPU        6.99       AMD          2005       1       
+380      Athlon 64 X2 4400+         CPU        5.99       AMD          2005       1       
+381      Athlon 64 X2 4200+         CPU        4.99       AMD          2005       1       
+382      Athlon 64 X2 3800+         CPU        3.99       AMD          2005       1       
+383      Athlon 64 3800+            CPU        9.99       AMD          2005       1       
+384      Athlon 64 3500+            CPU        8.99       AMD          2005       1       
+385      Athlon 64 3400+            CPU        7.99       AMD          2005       1       
+386      Athlon 64 3200+            CPU        6.99       AMD          2005       1       
+387      Athlon 64 3800+            CPU        9.99       AMD          2004       1       
+388      Athlon 64 3500+            CPU        7.99       AMD          2004       1       
+389      Athlon 64 3700+            CPU        5.99       AMD          2004       1       
+390      Athlon XP 3200+            CPU        9.99       AMD          2003       1       
+391      Athlon XP 3000+            CPU        7.99       AMD          2003       1       
+392      Athlon XP 2800+            CPU        6.99       AMD          2003       1       
+393      Athlon XP 2600+            CPU        5.99       AMD          2003       1       
+394      Athlon XP 2500+            CPU        4.99       AMD          2003       1       
+395      Athlon XP 1800+            CPU        7.99       AMD          2002       1       
+396      Athlon XP 1700+            CPU        6.99       AMD          2002       1       
+397      Athlon XP 1600+            CPU        5.99       AMD          2002       1       
+398      Athlon 950                 CPU        7.99       AMD          2000       1       
+399      Athlon 900                 CPU        6.99       AMD          2000       1       
+400      Athlon 850                 CPU        5.99       AMD          2000       1       
+401      Athlon 800                 CPU        4.99       AMD          2000       1       
+402      Athlon 750                 CPU        3.99       AMD          2000       1       
+403      Athlon 700                 CPU        2.99       AMD          2000       1       
+404      Athlon 650                 CPU        2.49       AMD          2000       1       
+405      Athlon 600                 CPU        1.99       AMD          2000       1       
+406      Intel Core i9 12900K       CPU        209.99     Intel        2021       1       
+407      Intel Core i9 12900        CPU        189.99     Intel        2022       1       
+408      Intel Core i7 12700K       CPU        169.99     Intel        2021       1       
+409      Intel Core i7 12700        CPU        149.99     Intel        2022       1       
+410      Intel Core i5 12600K       CPU        109.99     Intel        2021       1       
+411      Intel Core i5 12600        CPU        99.99      Intel        2022       1       
+412      Intel Core i5 12400        CPU        79.99      Intel        2022       1       
+413      Intel Core i3 12300        CPU        59.99      Intel        2022       1       
+414      Intel Core i3 12100        CPU        39.99      Intel        2022       1       
+415      Intel Core i9 11900K       CPU        179.99     Intel        2021       1       
+416      Intel Core i9 11900        CPU        159.99     Intel        2021       1       
+417      Intel Core i7 11700K       CPU        139.99     Intel        2021       1       
+418      Intel Core i7 11700        CPU        109.99     Intel        2021       1       
+419      Intel Core i5 11600K       CPU        99.99      Intel        2021       1       
+420      Intel Core i5 11600        CPU        79.99      Intel        2021       1       
+421      Intel Core i5 11500        CPU        69.99      Intel        2021       1       
+422      Intel Core i5 11400        CPU        49.99      Intel        2021       1       
+423      Intel Core i9 10900K       CPU        159.99     Intel        2020       1       
+424      Intel Core i9 10900        CPU        149.99     Intel        2020       1       
+425      Intel Core i7 10700K       CPU        119.99     Intel        2020       1       
+426      Intel Core i7 10700        CPU        99.99      Intel        2020       1       
+427      Intel Core i5 10600K       CPU        79.99      Intel        2020       1       
+428      Intel Core i5 10600        CPU        59.99      Intel        2020       1       
+429      Intel Core i5 10500        CPU        49.99      Intel        2020       1       
+430      Intel Core i5 10400        CPU        29.99      Intel        2020       1       
+431      Intel Core i3 10300        CPU        24.99      Intel        2020       1       
+432      Intel Core i3 10100        CPU        19.99      Intel        2020       1       
+433      Intel Core i9 9900K        CPU        109.99     Intel        2018       1       
+434      Intel Core i9 9900         CPU        99.99      Intel        2019       1       
+435      Intel Core i7 9700K        CPU        79.99      Intel        2018       1       
+436      Intel Core i7 9700         CPU        59.99      Intel        2019       1       
+437      Intel Core i5 9600K        CPU        49.99      Intel        2018       1       
+438      Intel Core i5 9600         CPU        44.99      Intel        2019       1       
+439      Intel Core i5 9500         CPU        39.99      Intel        2019       1       
+440      Intel Core i5 9400         CPU        34.99      Intel        2019       1       
+441      Intel Core i3 9300         CPU        29.99      Intel        2019       1       
+442      Intel Core i3 9100         CPU        19.99      Intel        2019       1       
+443      Intel Core i7 8086K        CPU        129.99     Intel        2018       1       
+444      Intel Core i7 8700K        CPU        79.99      Intel        2017       1       
+445      Intel Core i7 8700         CPU        59.99      Intel        2017       1       
+446      Intel Core i5 8600K        CPU        49.99      Intel        2017       1       
+447      Intel Core i5 8600         CPU        44.99      Intel        2018       1       
+448      Intel Core i5 8500         CPU        39.99      Intel        2018       1       
+449      Intel Core i5 8400         CPU        34.99      Intel        2017       1       
+450      Intel Core i3 8100         CPU        29.99      Intel        2017       1       
+451      Intel Core i7 7700K        CPU        79.99      Intel        2017       1       
+452      Intel Core i7 7700         CPU        69.99      Intel        2017       1       
+453      Intel Core i5 7600         CPU        59.99      Intel        2017       1       
+454      Intel Core i5 7500         CPU        39.99      Intel        2017       1       
+455      Intel Core i5 7400         CPU        29.99      Intel        2017       1       
+456      Intel Core i3 7100         CPU        9.99       Intel        2017       1       
+457      Intel Core i3 7300         CPU        14.99      Intel        2017       1       
+458      Intel Core i7 6700K        CPU        39.99      Intel        2015       1       
+459      Intel Core i7 6700         CPU        34.99      Intel        2015       1       
+460      Intel Core i5 6600K        CPU        29.99      Intel        2015       1       
+461      Intel Core i5 6600         CPU        24.99      Intel        2015       1       
+462      Intel Core i5 6500         CPU        19.99      Intel        2015       1       
+463      Intel Core i5 6400         CPU        14.99      Intel        2015       1       
+464      Intel Core i3 6300         CPU        9.99       Intel        2015       1       
+465      Intel Core i3 6100         CPU        4.99       Intel        2015       1       
+466      Intel Core i7 4790K        CPU        29.99      Intel        2014       1       
+467      Intel Core i7 4790         CPU        24.99      Intel        2014       1       
+468      Intel Core i7 4770K        CPU        19.99      Intel        2013       1       
+469      Intel Core i7 4770         CPU        14.99      Intel        2013       1       
+470      Intel Core i5 4690K        CPU        14.99      Intel        2014       1       
+471      Intel Core i5 4670K        CPU        9.99       Intel        2013       1       
+472      Intel Core i5 4670         CPU        9.99       Intel        2013       1       
+473      Intel Core i5 4590         CPU        7.99       Intel        2014       1       
+474      Intel Core i5 4570         CPU        7.99       Intel        2013       1       
+475      Intel Core i3 4370         CPU        4.99       Intel        2014       1       
+476      Intel Core i3 4130T        CPU        4.99       Intel        2013       1       
+477      Intel Core i7 3770K        CPU        29.99      Intel        2012       1       
+478      Intel Core i7 3770         CPU        24.99      Intel        2012       1       
+479      Intel Core i5 3570K        CPU        19.99      Intel        2012       1       
+480      Intel Core i5 3570         CPU        16.99      Intel        2012       1       
+481      Intel Core i5 3470         CPU        10.99      Intel        2012       1       
+482      Intel Core i3 3210         CPU        7.99       Intel        2012       1       
+483      Intel Core i7 2700K        CPU        19.99      Intel        2011       1       
+484      Intel Core i7 2600K        CPU        16.99      Intel        2011       1       
+485      Intel Core i7 2600         CPU        12.99      Intel        2011       1       
+486      Intel Core i5 2500K        CPU        7.99       Intel        2011       1       
+487      Intel Core i5 2400         CPU        4.99       Intel        2011       1       
+488      Intel Core i5 2300         CPU        3.99       Intel        2011       1       
+489      Intel Core i3 2100         CPU        2.99       Intel        2011       1       
+490      Intel Core i7 880          CPU        19.99      Intel        2010       1       
+491      Intel Core i7 875K         CPU        16.99      Intel        2010       1       
+492      Intel Core i7 870          CPU        14.99      Intel        2009       1       
+493      Intel Core i7 860          CPU        9.99       Intel        2009       1       
+494      Intel Core i5 760          CPU        6.99       Intel        2010       1       
+495      Intel Core i5 750          CPU        4.99       Intel        2009       1       
+496      Intel Core i7-920          CPU        17.99      Intel        2008       1       
+497      Intel Core i7-940          CPU        14.99      Intel        2008       1       
+498      Intel Core i7-950          CPU        12.99      Intel        2009       1       
+499      Intel Core i7-960          CPU        9.99       Intel        2009       1       
+500      Intel Core i5-680          CPU        7.99       Intel        2010       1       
+501      Intel Core i5-670          CPU        4.99       Intel        2010       1       
+502      Intel Core i3-560          CPU        3.99       Intel        2010       1       
+503      Intel Core i3-530          CPU        1.99       Intel        2010       1       
+504      Intel Core 2 Extreme QX9650 CPU        24.99      Intel        2007       1       
+505      Intel Core 2 Extreme QX9770 CPU        19.99      Intel        2007       1       
+506      Intel Core 2 Quad Q9650    CPU        17.99      Intel        2008       1       
+507      Intel Core 2 Quad Q9550    CPU        14.99      Intel        2008       1       
+508      Intel Core 2 Quad Q9450    CPU        12.99      Intel        2008       1       
+509      Intel Core 2 Quad Q9400    CPU        9.99       Intel        2008       1       
+510      Intel Core 2 Quad Q9300    CPU        5.99       Intel        2008       1       
+511      Intel Core 2 Quad Q8300    CPU        3.99       Intel        2008       1       
+512      Intel Core 2 Quad Q8200    CPU        1.99       Intel        2008       1       
+513      Intel Core 2 Duo E8200     CPU        7.99       Intel        2008       1       
+514      Intel Core 2 Duo E8300     CPU        5.99       Intel        2008       1       
+515      Intel Core 2 Duo E8400     CPU        3.99       Intel        2008       1       
+516      Intel Core 2 Duo E8500     CPU        2.99       Intel        2008       1       
+517      Intel Core 2 Duo E8600     CPU        0.99       Intel        2008       1       
+518      Intel Core 2 Duo E7200     CPU        3.99       Intel        2008       1       
+519      Intel Core 2 Duo E7300     CPU        2.99       Intel        2008       1       
+520      Intel Core 2 Duo E7400     CPU        1.99       Intel        2008       1       
+521      Intel Core 2 Extreme QX6700 CPU        39.99      Intel        2006       1       
+522      Intel Core 2 Extreme QX6800 CPU        34.99      Intel        2007       1       
+523      Intel Core 2 Quad Q6700    CPU        29.99      Intel        2007       1       
+524      Intel Core 2 Quad Q6600    CPU        24.99      Intel        2007       1       
+525      Intel Core 2 Duo E6850     CPU        19.99      Intel        2007       1       
+526      Intel Core 2 Duo E6750     CPU        16.99      Intel        2007       1       
+527      Intel Core 2 Duo E6550     CPU        14.99      Intel        2007       1       
+528      Intel Core 2 Duo E6700     CPU        12.99      Intel        2006       1       
+529      Intel Core 2 Duo E6600     CPU        9.99       Intel        2006       1       
+530      Intel Core 2 Duo E6400     CPU        6.99       Intel        2006       1       
+531      Intel Pentium D 960        CPU        19.99      Intel        2006       1       
+532      Intel Pentium D 950        CPU        16.99      Intel        2006       1       
+533      Intel Pentium D 940        CPU        14.99      Intel        2006       1       
+534      Intel Pentium D 930        CPU        11.99      Intel        2006       1       
+535      Intel Pentium D 920        CPU        7.99       Intel        2006       1       
+536      Intel Pentium D 840        CPU        14.99      Intel        2005       1       
+537      Intel Pentium D 830        CPU        12.99      Intel        2005       1       
+538      Intel Pentium D 820        CPU        9.99       Intel        2005       1       
+539      Intel Pentium 4 HT 670     CPU        9.99       Intel        2005       1       
+540      Intel Pentium 4 HT 660     CPU        7.99       Intel        2005       1       
+541      Intel Pentium 4 HT 650     CPU        6.99       Intel        2005       1       
+542      Intel Pentium 4 HT 640     CPU        4.99       Intel        2005       1       
+543      Intel Pentium 4 HT 570J    CPU        7.99       Intel        2004       1       
+544      Intel Pentium 4 HT 560J    CPU        5.99       Intel        2004       1       
+545      Intel Pentium 4 HT 550J    CPU        4.99       Intel        2004       1       
+546      Intel Pentium 4 HT 540J    CPU        3.99       Intel        2004       1       
+547      Intel Pentium 4 HT 540     CPU        2.99       Intel        2004       1       
+548      Intel Pentium 4 HT 540     CPU        3.99       Intel        2004       1       
+549      Intel Pentium 4 HT 530     CPU        2.99       Intel        2004       1       
+550      Intel Pentium 4 HT 520     CPU        1.99       Intel        2004       1       
+551      Intel Pentium 4 HT 3.2     CPU        4.99       Intel        2003       1       
+552      Intel Pentium 4 HT 3.0     CPU        3.99       Intel        2003       1       
+553      Intel Pentium 4 HT 2.8C    CPU        2.99       Intel        2003       1       
+554      Intel Pentium 4 HT 2.6C    CPU        1.99       Intel        2003       1       
+555      Intel Pentium 4 HT 2.4C    CPU        0.99       Intel        2003       1       
+556      Intel Pentium 4 2.8        CPU        4.99       Intel        2002       1       
+557      Intel Pentium 4 2.66       CPU        3.99       Intel        2002       1       
+558      Intel Pentium 4 2.53       CPU        3.49       Intel        2002       1       
+559      Intel Pentium 4 2.4B       CPU        2.99       Intel        2002       1       
+560      Intel Pentium 4 2.0A       CPU        1.99       Intel        2002       1       
+561      Intel Pentium 4 1.6A       CPU        0.99       Intel        2002       1       
+562      Intel Pentium 4 2.0        CPU        3.99       Intel        2001       1       
+563      Intel Pentium 4 1.8        CPU        3.49       Intel        2001       1       
+564      Intel Pentium 4 1.6        CPU        2.99       Intel        2001       1       
+565      Intel Pentium 4 1.4        CPU        2.49       Intel        2001       1       
+566      Intel Pentium 3 1400       CPU        2.99       Intel        2001       1       
+567      Intel Pentium 3 1333       CPU        2.49       Intel        2001       1       
+568      Intel Pentium 3 1200       CPU        1.99       Intel        2001       1       
+569      Intel Pentium 3 1133       CPU        3.49       Intel        2000       1       
+570      Intel Pentium 3 1100       CPU        2.99       Intel        2000       1       
+571      Intel Pentium 3 1000       CPU        1.99       Intel        2000       1       
+572      Intel Pentium 3 933        CPU        1.49       Intel        2000       1       
+573      Intel Pentium 3 900        CPU        0.99       Intel        2000       1       
+574      Intel Pentium 3 866        CPU        0.69       Intel        2000       1       
+575      Intel Pentium 3 850        CPU        0.69       Intel        2000       1       
+576      Intel Pentium 3 800        CPU        0.99       Intel        1999       1       
+577      Intel Pentium 3 750        CPU        0.99       Intel        1999       1       
+578      Intel Pentium 3 733        CPU        0.99       Intel        1999       1       
+579      Intel Pentium 3 700        CPU        0.79       Intel        1999       1       
+580      Intel Pentium 3 667        CPU        0.79       Intel        1999       1       
+581      Intel Pentium 3 650        CPU        0.79       Intel        1999       1       
+582      Intel Pentium 3 600        CPU        0.59       Intel        1999       1       
+583      Intel Pentium 3 500        CPU        0.59       Intel        1999       1       
+584      Intel Pentium 2 450        CPU        0.99       Intel        1998       1       
+585      Intel Pentium 2 400        CPU        0.99       Intel        1998       1       
+586      Intel Pentium 2 350        CPU        0.99       Intel        1998       1       
+587      Intel Pentium 2 333        CPU        0.99       Intel        1998       1       
+588      Intel Pentium 2 300        CPU        0.99       Intel        1997       1       
+589      Intel Pentium 2 266        CPU        0.99       Intel        1997       1       
+590      Intel Pentium 2 233        CPU        0.99       Intel        1997       1       
+591      Intel Pentium MMX 233      CPU        0.99       Intel        1997       1       
+592      Intel Pentium MXX 200      CPU        0.99       Intel        1997       1       
+593      Intel Pentium MXX 166      CPU        0.79       Intel        1997       1       
+594      Intel Pentium 200          CPU        0.79       Intel        1996       1       
+595      Intel Pentium 166          CPU        0.79       Intel        1996       1       
+596      Intel Pentium 150          CPU        0.79       Intel        1996       1       
+597      Intel Pentium 133          CPU        0.59       Intel        1995       1       
+598      Intel Pentium 120          CPU        0.69       Intel        1995       1       
+599      Intel Pentium 100          CPU        0.69       Intel        1994       1       
+600      Intel Pentium 90           CPU        0.69       Intel        1994       1       
+601      Intel Pentium 75           CPU        0.59       Intel        1994       1       
+602      Intel Pentium 66           CPU        0.59       Intel        1993       1       
+603      Intel Pentium 60           CPU        0.59       Intel        1993       1       
+604      Intel Pentium 50           CPU        0.49       Intel        1993       1       
+605      Intel i486SX-S             CPU        0.59       Intel        1993       1       
+606      Intel i486DX2-S            CPU        0.59       Intel        1993       1       
+607      Intel i486DX-S             CPU        0.49       Intel        1993       1       
+608      Intel i486DX2              CPU        0.49       Intel        1992       1       
+609      Intel i486SX               CPU        0.49       Intel        1992       1       
+610      Intel i486SL               CPU        0.39       Intel        1992       1       
+611      Intel i486DX               CPU        0.39       Intel        1991       1       
+612      256KB SIMM                 RAM        0.99       Toshiba      1991       1       
+613      512KB SIMM                 RAM        1.49       Toshiba      1991       1       
+614      1MB SIMM                   RAM        1.99       Toshiba      1991       1       
+615      4MB SIMM                   RAM        2.99       Toshiba      1991       1       
+616      1MB SIPP                   RAM        2.49       Toshiba      1992       1       
+617      2MB SIPP                   RAM        4.99       Toshiba      1992       1       
+618      4MB SIPP                   RAM        6.99       Toshiba      1992       1       
+619      8MB SIPP                   RAM        8.99       Toshiba      1992       1       
+620      16MB SIPP                  RAM        12.99      Toshiba      1992       1       
+621      2MB FPRAM                  RAM        2.99       Toshiba      1991       1       
+622      8MB FPRAM                  RAM        4.99       Toshiba      1995       1       
+623      16MB FPRAM                 RAM        6.99       Toshiba      1995       1       
+624      4MB FPRAM                  RAM        3.99       Toshiba      1995       1       
+625      4MB EDO                    RAM        4.99       Micron       1996       1       
+626      8MB EDO                    RAM        6.99       Micron       1996       1       
+627      16MB EDO                   RAM        9.99       Micron       1996       1       
+628      32MB EDO                   RAM        14.99      Micron       1996       1       
+629      64MB SDR                   RAM        12.99      Micron       1997       1       
+630      128MB SDR                  RAM        16.99      Micron       1997       1       
+631      256MB SDR                  RAM        19.99      Micron       1998       1       
+632      512MB SDR                  RAM        24.99      Micron       1998       1       
+633      64MB RDRAM                 RAM        12.99      Rambus       1999       1       
+634      128MB RDRAM                RAM        14.99      Rambus       1999       1       
+635      256MB RDRAM                RAM        17.99      Rambus       1999       1       
+636      512MB RDRAM                RAM        19.99      Rambus       2000       1       
+637      1GB RDRAM                  RAM        29.99      Rambus       2000       1       
+638      128MB DDR-200              RAM        3.99       Micron       2000       1       
+639      256MB DDR-200              RAM        4.99       Micron       2000       1       
+640      128MB DDR-266              RAM        5.99       Micron       2000       1       
+641      256MB DDR-266              RAM        7.99       Micron       2001       1       
+642      128MB DDR-333              RAM        8.99       Micron       2001       1       
+643      512MB DDR-266              RAM        9.99       Micron       2001       1       
+644      512MB DDR-200              RAM        6.99       Micron       2001       1       
+645      256MB DDR-333              RAM        8.99       Micron       2002       1       
+646      512MB DDR-333              RAM        9.99       Micron       2002       1       
+647      1GB DDR-200                RAM        12.99      Micron       2002       1       
+648      1GB DDR-266                RAM        14.99      Micron       2002       1       
+649      256MB DDR-400              RAM        10.99      Micron       2002       1       
+650      512MB DDR-400              RAM        12.99      Micron       2003       1       
+651      1GB DDR-333                RAM        14.99      Micron       2003       1       
+652      1GB DDR-400                RAM        16.99      Micron       2003       1       
+653      512MB DDR2-400             RAM        9.99       Micron       2003       1       
+654      512MB DDR2-533             RAM        11.99      Micron       2003       1       
+655      1GB DDR2-400               RAM        11.99      Micron       2003       1       
+656      1GB DDR2-533               RAM        13.99      Micron       2003       1       
+657      512MB DDR2-667             RAM        12.99      Micron       2004       1       
+658      1GB DDR2-667               RAM        14.99      Micron       2004       1       
+659      512MB DDR2-800             RAM        12.99      Micron       2005       1       
+660      2GB DDR2-400               RAM        9.99       Micron       2005       1       
+661      2GB DDR2-533               RAM        12.99      Micron       2005       1       
+662      1GB DDR2-800               RAM        14.99      Micron       2005       1       
+663      1GB DDR2-1066              RAM        13.99      Micron       2006       1       
+664      2GB DDR2-667               RAM        14.99      Micron       2006       1       
+665      2GB DDR2-800               RAM        16.99      Micron       2006       1       
+666      2GB DDR2-1066              RAM        19.99      Micron       2006       1       
+667      1GB DDR3-800               RAM        9.99       Micron       2007       1       
+668      1GB DDR3-1066              RAM        10.99      Micron       2007       1       
+669      1GB DDR3-1333              RAM        11.99      Micron       2007       1       
+670      2GB DDR3-800               RAM        10.99      Micron       2007       1       
+671      2GB DDR3-1066              RAM        12.99      Micron       2007       1       
+672      2GB DDR3-1333              RAM        14.99      Micron       2007       1       
+673      4GB DDR3-1066              RAM        19.99      Micron       2009       1       
+674      4GB DDR3-800               RAM        14.99      Micron       2009       1       
+675      4GB DDR3-1333              RAM        16.99      Micron       2009       1       
+676      2GB DDR3-1600              RAM        16.99      Micron       2009       1       
+677      8GB DDR3-1333              RAM        12.99      Micron       2011       1       
+678      4GB DDR3-1866              RAM        14.99      Micron       2011       1       
+680      2GB DDR3-1866              RAM        9.99       Micron       2011       1       
+681      4GB DDR3-2133              RAM        14.99      Micron       2012       1       
+683      8GB DDR3-1600              RAM        17.99      Micron       2012       1       
+684      8GB DDR3-1333              RAM        14.99      Micron       2012       1       
+685      8GB DDR3-2133              RAM        22.99      Micron       2013       1       
+686      4GB DDR4-2133              RAM        27.99      Micron       2014       1       
+687      4GB DDR4-2400              RAM        29.99      Micron       2015       1       
+688      8GB DDR4-2133              RAM        44.99      Micron       2015       1       
+689      8GB DDR4-2400              RAM        49.99      Micron       2016       1       
+690      4GB DDR4-2666              RAM        34.99      Mcron        2016       1       
+691      4GB DDR4-2933              RAM        39.99      Micron       2016       1       
+692      8GB DDR4-2666              RAM        49.99      Micron       2016       1       
+693      8GB DDR4-2933              RAM        52.99      Micron       2016       1       
+694      4GB DDR4-3200              RAM        44.99      Micron       2017       1       
+695      8GB DDR4-3200              RAM        69.99      Micron       2017       1       
+696      4GB DDR4-3600              RAM        39.99      Micron       2018       1       
+697      8GB DDR4-3600              RAM        79.99      Micron       2018       1       
+698      16GB DDR4-3200             RAM        139.99     Micron       2018       1       
+699      16GB DDR4-2933             RAM        119.99     Micron       2018       1       
+700      16GB DDR4-2666             RAM        99.99      Micron       2018       1       
+701      16GB DDR4-2133             RAM        99.99      Micron       2018       1       
+702      8GB DDR4-4133              RAM        89.99      Micron       2019       1       
+703      16GB DDR4-4133             RAM        199.99     Micron       2019       1       
+========================================================
+Total amount of 701 Components exported

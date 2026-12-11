@@ -530,14 +530,28 @@ public class Main {
                     "id", "name", "type", "price", "brand", "release", "stock");
             out.println("-".repeat(90));
 
-            
+            for (Components c : components) {
+                String type = (c.getComponentType() == null || c.getComponentType().isBlank())
+                        ? "-" : c.getComponentType();
+                out.printf("%-8s %-26s %-10s %-10s %-12s %-10s %-8s%n",
+                        c.getID(), c.getName(), c.getComponentType(), c.getPrice(), c.getBrand(),c.getRelease(),c.getStock());
+
+                count++;
+            }
+
+            out.println("========================================================");
+            out.println("Total amount of " + count + " Components exported");
+
+            System.out.println("================================================");
+            System.out.print("Exported successfully to path: " + finalPath);
 
         } catch (IOException e) {
                 System.out.println("error writing to path: " + e.getMessage());
             }
         }
 
-    }
+
+
 
     // exports price stats (placeholder for now)
     private static void exportPriceStats(ArrayList<Components> components) {
