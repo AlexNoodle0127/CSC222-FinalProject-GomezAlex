@@ -53,7 +53,7 @@ public class Main {
                 case 5 -> exportTop(components, sc);
                 case 6 -> exportByYear(components,sc);
                 case 7 -> saveAllComponents(components);
-                case 8 -> exportPriceStats(components);
+                case 8 -> searchDetailedSpecsByID(components,sc);
                 case 9 -> AddComponent(components, sc);
                 case 0 -> System.out.println("Exiting program...");
                 default -> System.out.println("Please choose an option between 0 and 7");
@@ -97,7 +97,7 @@ public class Main {
         System.out.println("(5) Export Most Expensive");
         System.out.println("(6) Export by Release Year");
         System.out.println("(7) Export All Components");
-        System.out.println("(8) Export Price Stats");
+        System.out.println("(8) Search Detailed Specs By ID");
         System.out.println("(9) Add Component");
         System.out.println("(0) Exit");
         System.out.println("=============================================");
@@ -164,7 +164,14 @@ public class Main {
                 } catch (NumberFormatException e) {
                     continue;
                 }
-                list.add (new Components(id, name, type, price, brand, release, stock));
+
+                switch (type.toUpperCase()) {
+
+                    case "GPU" -> list.add(new GPU(id, name, type, price, brand, release, stock,"","","",""));
+
+                    default -> list.add(new Components(id,name,type,price,brand,release,stock));
+                }
+
             }
 
         } catch (FileNotFoundException e) {
@@ -509,7 +516,7 @@ public class Main {
         }
 
     }
-    // Save All Components (placeholder for now)
+    // Save All Components into a CSV
     private static void saveAllComponents(ArrayList<Components> components) {
 
         if (components.isEmpty()) {
@@ -553,8 +560,29 @@ public class Main {
 
 
 
-    // exports price stats (placeholder for now)
-    private static void exportPriceStats(ArrayList<Components> components) {
+    // Searches detailed specification of a Component by their ID (placeholder for now)
+    private static void searchDetailedSpecsByID(ArrayList<Components> components, Scanner sc) {
+
+        if (components.isEmpty()) {
+            System.out.println("no data has been loaded.");
+            return;
+        }
+
+        System.out.println("==========================================");
+        System.out.print("Enter a Component ID: ");
+        String componentID = sc.nextLine().trim();
+
+        for (Components c : components) {
+
+            if (c.getID().equalsIgnoreCase(componentID)) {
+
+                c.readHardwareSpecs();
+                c.DisplaySpecs();
+                return;
+            }
+        }
+
+        System.out.println("There is no Component with that ID: " + componentID);
 
     }
 
