@@ -32,12 +32,12 @@ class CPU extends Components {
     @Override
     public void readHardwareSpecs() {
 
-        String GPU_PATH = "src/data/GPU_specs.csv";
-        File f = new File(GPU_PATH);
+        String CPU_PATH = "src/data/CPU_specs.csv";
+        File f = new File(CPU_PATH);
 
         if (!f.exists()) {
             System.out.println("==========================================");
-            System.out.println("Could not find file in: " + GPU_PATH);
+            System.out.println("Could not find file in: " + CPU_PATH);
             System.out.println("==========================================");
         }
 

@@ -31,12 +31,12 @@ class Storage extends Components {
     @Override
     public void readHardwareSpecs() {
 
-        String GPU_PATH = "src/data/GPU_specs.csv";
-        File f = new File(GPU_PATH);
+        String STORAGE_PATH = "src/data/Storage_specs.csv";
+        File f = new File(STORAGE_PATH);
 
         if (!f.exists()) {
             System.out.println("==========================================");
-            System.out.println("Could not find file in: " + GPU_PATH);
+            System.out.println("Could not find file in: " + STORAGE_PATH);
             System.out.println("==========================================");
         }
 

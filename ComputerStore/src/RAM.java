@@ -32,12 +32,12 @@ class RAM extends Components {
     @Override
     public void readHardwareSpecs() {
 
-        String GPU_PATH = "src/data/GPU_specs.csv";
-        File f = new File(GPU_PATH);
+        String RAM_PATH = "src/data/RAM_specs.csv";
+        File f = new File(RAM_PATH);
 
         if (!f.exists()) {
             System.out.println("==========================================");
-            System.out.println("Could not find file in: " + GPU_PATH);
+            System.out.println("Could not find file in: " + RAM_PATH);
             System.out.println("==========================================");
         }
 
