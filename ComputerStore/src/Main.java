@@ -122,6 +122,18 @@ public class Main {
         return lower.startsWith("id,") || lower.contains("price");
     }
 
+    private static double parseDouble(Scanner sc, String prompt) {
+        while (true) {
+            System.out.println(prompt);
+            String line = sc.nextLine().trim();
+            try {
+                return Double.parseDouble(line);
+            } catch (NumberFormatException e) {
+                System.out.println("Please enter a valid number");
+            }
+        }
+    }
+
     // This is the module that loads the components from a file
     private static ArrayList<Components> loadComponents(String path) {
         ArrayList<Components> list = new ArrayList<>();
@@ -589,8 +601,56 @@ public class Main {
     // Adds Components (placeholder for now)
     private static void AddComponent(ArrayList<Components> components, Scanner sc) {
         if (components.isEmpty()) {
-
+            System.out.println("no data has been loaded.");
+            return;
         }
+
+        System.out.println("============================================");
+        System.out.print("Enter new component ID: ");
+        String componentID = sc.nextLine().trim();
+        System.out.print("enter new Component Name: ");
+        String componentName = sc.nextLine().trim();
+
+        System.out.println("============================================");
+        System.out.println("Enter a Component Type from these options");
+        System.out.println("============================================");
+        System.out.println("(1) CPU");
+        System.out.println("(2) GPU");
+        System.out.println("(3) RAM");
+        System.out.println("(4) Storage");
+        System.out.println("(5) PSU");
+        System.out.println("============================================");
+        int componentChoice = readInt(sc, "Select Component Type <> > ");
+
+        String componentType = switch (componentChoice) {
+            case 1 -> "CPU";
+            case 2 -> "GPU";
+            case 3 -> "RAM";
+            case 4 -> "Storage";
+            case 5 -> "PSU";
+            default -> "";
+        };
+
+        if (componentID.isEmpty() || componentName.isEmpty() || componentType.isEmpty()) {
+            System.out.println("Error: You need to enter basic details");
+            return;
+        }
+
+        double componentPrice = parseDouble(sc, "Enter Component Price: ");
+        if (componentPrice < 0) {
+            System.out.println("Price cannot be lower than 0");
+            return;
+        }
+
+        System.out.print("Enter Component Brand: ");
+        String componentBrand = sc.nextLine().trim();
+        System.out.print("Enter Release Year: ");
+        String componentRelease = sc.nextLine().trim();
+        System.out.print("Enter Amount of Stock in Store: ");
+        String componentStock = sc.nextLine().trim();
+
+        components.add(new Components(componentID,componentName,componentType,componentPrice,componentBrand,componentRelease,componentStock));
+        System.out.println("Added New Component " + componentName + " to Hardware Store");
 
     }
 

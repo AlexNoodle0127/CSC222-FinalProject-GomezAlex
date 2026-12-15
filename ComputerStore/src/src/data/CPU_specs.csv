@@ -1,0 +1,3 @@
+id,socket,frequency,cores,threads
+461,LGA 1151,4100,4,8
+285,AM4,4700,8,16
