@@ -704,5 +704,69 @@ id       name                       type       price      brand        release  
 701      16GB DDR4-2133             RAM        99.99      Micron       2018       1       
 702      8GB DDR4-4133              RAM        89.99      Micron       2019       1       
 703      16GB DDR4-4133             RAM        199.99     Micron       2019       1       
+704      40MB Hard Drive            Storage    9.99       Seagate      1991       1       
+705      120MB Hard Drive           Storage    12.99      Seagate      1991       1       
+707      320MB Hard Drive           Storage    16.99      Seagate      1993       1       
+708      500MB Hard Drive           Storage    19.99      Seagate      1993       1       
+709      750MB Hard Drive           Storage    19.99      Seagate      1994       1       
+710      1GB Hard Drive             Storage    19.99      Seagate      1995       1       
+711      2GB Hard Drive             Storage    19.99      Seagate      1995       1       
+712      4GB Hard Drive             Storage    24.99      Seagate      1996       1       
+713      8GB Hard Drive             Storage    24.99      Seagate      1997       1       
+714      16GB Hard Drive            Storage    24.99      Seagate      1998       1       
+715      20GB Hard Drive            Storage    24.99      Seagate      1999       1       
+716      40GB Hard Drive            Storage    24.99      Seagate      1999       1       
+717      60GB Hard Drive            Storage    24.99      Seagate      2000       1       
+718      80GB Hard Drive            Storage    24.99      Seagate      2001       1       
+719      120GB Hard Drive           Storage    24.99      Seagate      2002       1       
+720      160GB Hard Drive           Storage    24.99      Seagate      2003       1       
+721      200GB Hard Drive           Storage    24.99      Seagate      2003       1       
+722      240GB Hard Drive           Storage    27.99      Seagate      2004       1       
+723      320GB Hard Drive           Storage    27.99      Seagate      2005       1       
+724      480GB Hard Drive           Storage    29.99      Seagate      2006       1       
+725      1TB Hard Drive             Storage    39.99      Seagate      2007       1       
+726      2TB Hard Drive             Storage    59.99      Seagate      2009       1       
+727      4TB Hard Drive             Storage    99.99      Seagate      2011       1       
+728      64GB Sata SSD              Storage    19.99      Samsung      2011       1       
+729      128GB Sata SSD             Storage    19.99      Samsung      2011       1       
+730      120GB Sata SSD             Storage    19.99      Samsung      2012       1       
+731      240GB Sata SSD             Storage    29.99      Samsung      2014       1       
+732      320GB Sata SSD             Storage    44.99      Samsung      2015       1       
+733      480GB Sata SSD             Storage    49.99      Samsung      2016       1       
+734      8TB Hard Drive             Storage    249.99     Seagate      2016       1       
+735      1TB Sata SSD               Storage    119.99     Samsung      2016       1       
+736      2TB Sata SSD               Storage    199.99     Samsung      2017       1       
+737      4TB Sata SSD               Storage    399.99     Samsung      2018       1       
+738      128GB NVMe                 Storage    29.99      Samsung      2018       1       
+739      256GB NVMe                 Storage    39.99      Samsung      2018       1       
+740      8TB Sata SSD               Storage    699.99     Samsung      2020       1       
+741      512GB NVMe                 Storage    79.99      Samsung      2020       1       
+742      1TB NVMe                   Storage    169.99     Samsung      2020       1       
+743      2TB NVMe                   Storage    249.99     Samsung      2020       1       
+744      4TB NVMe                   Storage    449.99     Samsung      2020       1       
+745      8TB NVMe                   Storage    699.99     Samsung      2020       1       
+746      1600w 80+ Titanium         PSU        349.99     Corsair      2021       1       
+747      1400w 80+ Titanium         PSU        269.99     Corsair      2021       1       
+748      1200w 80+ Titanium         PSU        229.99     Corsair      2021       1       
+749      1600w 80+ Platinum         PSU        299.99     Corsair      2019       1       
+750      1400w 80+ Platinum         PSU        239.99     Corsair      2019       1       
+751      1200w 80+ Platinum         PSU        199.99     Corsair      2019       1       
+752      1000w 80+ Platinum         PSU        149.99     Corsair      2019       1       
+753      1000w 80+ Gold             PSU        99.99      Corsair      2018       1       
+754      850w 80+ Gold              PSU        79.99      Corsair      2018       1       
+755      750w 80+ Gold              PSU        59.99      Corsair      2018       1       
+756      750w 80+ Bronze            PSU        49.99      Corsair      2018       1       
+757      750w 80+ White             PSU        44.99      Corsair      2018       1       
+758      650w 80+ Gold              PSU        44.99      Corsair      2018       1       
+759      650w 80+ Bronze            PSU        39.99      Corsair      2018       1       
+760      650w 80+ White             PSU        35.99      Corsair      2018       1       
+761      550w 80+ Bronze            PSU        29.99      Corsair      2018       1       
+762      550w 80+ White             PSU        24.99      Corsair      2018       1       
+763      500w 80+ White             PSU        24.99      Corsair      2017       1       
+764      500w Non-Rated             PSU        24.99      Corsair      2017       1       
+765      450w Non-Rated             PSU        19.99      Corsair      2016       1       
+766      450w 80+ Bronze            PSU        22.99      Corsair      2016       1       
+767      350w Non-Rated             PSU        16.99      Corsair      2016       1       
+768      250w Non-Rated             PSU        9.99       Corsair      2015       1       
 ========================================================
-Total amount of 701 Components exported
+Total amount of 765 Components exported
